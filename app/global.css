@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .gradient-text {
+    background: linear-gradient(180deg, #FF9A66 0%, #FF6670 80.62%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+  }
+
+  .gradient-bg {
+    background: linear-gradient(180deg, #FF9A66 0%, #FF6670 80.62%);
+  }
+}
